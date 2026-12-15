@@ -1,0 +1,16 @@
+{
+ "name": "gen_cfm",
+ "group": "GEN",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "FD",
+ "value": 2.1674,
+ "chance": 584.4215,
+ "first10_loss": 0.1245,
+ "last10_loss": 0.09185,
+ "gpu_h": 1.326,
+ "gpu": "0",
+ "date": "2026-12-14 16:54",
+ "notes": "steps 20000/20000, FD curve [3.4, 2.8, 2.5, 2.2]"
+}
