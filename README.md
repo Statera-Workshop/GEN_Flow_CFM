@@ -11,7 +11,7 @@ Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 1)
 | Metric | FD = **2.1674** (reference: chance / trivial baseline = 584.4215) |
 | Training loss, first 10 % → last 10 % | 0.1245 → 0.09185 |
 | Compute | 1.326 GPU-h on one RTX 4090, seed 777 |
-| Seed repeats (778-781) | 1/1 pass |
+| Seed repeats (778-781) | 4/4 pass |
 
 ![training loss](results/curve.png)
 ![samples](results/samples.png)
